@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities */
+:root {
+  --red: #d32f2f;
+}
+
+/* small helpers to match mockup spacing */
+.container { @apply mx-auto px-4 }
+.card { @apply bg-white rounded-lg shadow-md p-6 }
+.primary-btn { @apply bg-red-600 text-white font-semibold px-4 py-2 rounded-lg hover:bg-red-700 }

@@ -1,0 +1,47 @@
+:root{
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --red: #d32f2f; /* primary red */
+  --red-dark: #b71c1c;
+  --muted: #6b7280;
+  --text: #0f172a;
+}
+
+*{box-sizing:border-box}
+body{font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:var(--text); margin:0}
+.app-root{min-height:100vh}
+.topbar{display:flex;gap:20px;padding:18px 24px;background:#fff;border-bottom:1px solid #eef2f7}
+.topbar a{color:var(--red);text-decoration:none;font-weight:700}
+
+.page{display:flex;justify-content:center;align-items:flex-start;padding:40px}
+.card{width:720px;max-width:96%;background:var(--card);padding:28px;border-radius:12px;box-shadow:0 10px 30px rgba(18,38,63,0.06)}
+.card h1{margin:0 0 18px;font-size:20px}
+
+/* Form grid */
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px 16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1 / -1}
+.field label{font-size:13px;color:var(--muted);font-weight:600}
+.field input,.field select,.field textarea{padding:12px;border-radius:8px;border:1px solid #e6eef9;font-size:15px}
+.field textarea{min-height:80px}
+
+.actions{display:flex;gap:12px;margin-top:12px}
+.primary-btn{background:var(--red);color:#fff;padding:12px 18px;border-radius:10px;border:none;cursor:pointer;font-weight:700}
+.primary-btn:hover{background:var(--red-dark);transform:translateY(-1px)}
+.primary-btn:active{transform:translateY(0)}
+.primary-btn[disabled]{background:#f7c6c6;cursor:not-allowed}
+
+.ticket{margin-top:18px;padding:16px;border-radius:10px;background:#f8fbff;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+.ticket .full{grid-column:1 / -1}
+.ticket .label{color:var(--muted);font-size:13px}
+.ticket .value{font-weight:700}
+
+.message{margin-top:12px;padding:10px;border-radius:8px}
+.message.success{background:#e6f4ea;color:#064e3b}
+.message.error{background:#fff1f0;color:#9b1c1c}
+
+@media (max-width: 840px){
+  .card{width:92%}
+  .form-grid{grid-template-columns:1fr}
+  .ticket{grid-template-columns:1fr}
+}
