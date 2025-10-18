@@ -5,7 +5,7 @@ Setiap bagian dikelompokkan ke dalam folder terpisah agar mudah dibaca dan dijal
 ## Struktur Repositori
 
 ```
-parkee-technical-test/
+parking-management-system/
 │
 ├── java/               # Soal Java (struktur data & teori)
 │   ├── Node.java
